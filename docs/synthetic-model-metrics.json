@@ -1,0 +1,29 @@
+{
+  "version": "synthetic-logistic-v1",
+  "records": 3600,
+  "training_records": 2700,
+  "test_records": 900,
+  "accuracy": 0.7589,
+  "roc_auc": 0.8479,
+  "confusion_matrix": [
+    [
+      316,
+      105
+    ],
+    [
+      112,
+      367
+    ]
+  ],
+  "features": [
+    "monthly_income",
+    "monthly_debt",
+    "missed_payments",
+    "amount",
+    "tenure_months",
+    "debt_to_income",
+    "installment_to_income"
+  ],
+  "label": "synthetic simulated default (1)",
+  "random_seed": 42
+}

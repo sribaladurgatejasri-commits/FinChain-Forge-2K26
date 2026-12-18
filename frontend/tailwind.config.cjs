@@ -1,0 +1,1 @@
+module.exports={content:[require("node:path").join(__dirname,"index.html"),require("node:path").join(__dirname,"src/**/*.{js,jsx}")],theme:{extend:{colors:{ink:"#0c1425",panel:"#121e33",mint:"#48e0ba"},fontFamily:{sans:["Inter","Segoe UI","sans-serif"]}}},plugins:[]};

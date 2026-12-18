@@ -1,0 +1,2 @@
+const {ethers}=require("ethers");const d=require("../blockchain/deployment.json");
+(async()=>{const p=new ethers.JsonRpcProvider("http://127.0.0.1:8545");const r=await p.getTransactionReceipt(d.deploymentTx);if(!r||r.status!==1||(await p.getCode(d.address))==="0x")throw Error("Deployment missing");console.log("Existing local deployment verified.");p.destroy()})().catch(e=>{console.error(e.message);process.exitCode=1});
