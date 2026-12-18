@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: finchain-forge-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    envVars:
+      - key: DEMO_ACCESS_PASSWORD
+        generateValue: true
+      - key: IPFS_PROVIDER
+        value: pinata
+      - key: PINATA_JWT
+        sync: false
+      - key: PINATA_GATEWAY
+        value: https://gateway.pinata.cloud
